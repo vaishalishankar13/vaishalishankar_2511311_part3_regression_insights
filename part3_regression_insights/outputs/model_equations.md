@@ -49,7 +49,9 @@ P-value
 Business interpretation
 
 Every ₹1 increase in marketing spend is associated with an average increase of 2.129575328 rupees in monthly sales.
+
 Whether the variable appears useful
+
 yes, the variable is significant as its p value < 0.05.
 
 Regression equation-2
@@ -62,9 +64,11 @@ R-squared
 Coefficient
 
 35.67803107
+
 Intercept-
 
 446410.5829
+
 P-value
 
 4.75036150900547E-94
@@ -72,6 +76,7 @@ P-value
 Business interpretation
 
 Every 1 montly vistor count increase is associated with an average increase of 35.678 rupees in monthly sales.
+
 Whether the variable appears useful
 yes, the variable is significant as its p value < 0.05.
 
